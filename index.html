@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Toko Online alvin x ujang Store</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f5f5f5;
+margin:0;
+}
+
+header{
+background:#ff5722;
+color:white;
+padding:15px;
+text-align:center;
+font-size:24px;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.produk{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+margin-top:20px;
+}
+
+.card{
+background:white;
+width:200px;
+padding:10px;
+margin:10px;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:5px;
+}
+
+.harga{
+color:#ff5722;
+font-weight:bold;
+}
+
+form{
+background:white;
+padding:20px;
+margin-top:30px;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+margin-bottom:15px;
+}
+
+button{
+background:#ff5722;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+font-size:16px;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+alvin store
+</header>
+
+<div class="container">
+
+<h2>Daftar Produk</h2>
+
+<div class="produk">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<h3>Sepatu Sport</h3>
+<p class="harga">Rp350.000</p>
+<p>Sepatu olahraga nyaman untuk aktivitas sehari-hari.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+<h3>Hoodie Streetwear</h3>
+<p class="harga">Rp250.000</p>
+<p>Hoodie hangat dengan bahan lembut dan stylish.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3">
+<h3>Tas Ransel</h3>
+<p class="harga">Rp200.000</p>
+<p>Tas kuat cocok untuk sekolah atau traveling.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+<h3>Kaos Casual</h3>
+<p class="harga">Rp120.000</p>
+<p>Kaos nyaman dipakai sehari-hari.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083">
+<h3>Jam Tangan</h3>
+<p class="harga">Rp500.000</p>
+<p>Jam tangan stylish dengan desain modern.</p>
+</div>
+
+</div>
+
+<h2>Form Pemesanan</h2>
+
+<form>
+
+<label>Nama Pembeli</label>
+<input type="text">
+
+<label>Pilih Produk</label>
+<select>
+<option>Sepatu Sport</option>
+<option>Hoodie Streetwear</option>
+<option>Tas Ransel</option>
+<option>Kaos Casual</option>
+<option>Jam Tangan</option>
+</select>
+
+<label>Jumlah</label>
+<input type="number">
+
+<label>Alamat Pengiriman</label>
+<textarea></textarea>
+
+<button type="submit">Pesan Sekarang</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
